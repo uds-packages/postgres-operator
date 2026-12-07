@@ -24,19 +24,14 @@ jobs:
       id-token: write
     strategy:
       matrix:
-        flavor: [upstream, registry1, unicorn]
+        flavor: [upstream, unicorn]
         architecture: [amd64, arm64]
-        exclude:
-          - flavor: registry1
-            architecture: arm64
     steps:
       - name: Build, test, sign, and publish
-        uses: defenseunicorns/uds-common/.github/actions/publish@807de6f4efca9f51ee5e8d3e466d5f089c9eaab8 # v1.34.1
+        uses: defenseunicorns/uds-common/.github/actions/publish@b77917738960da181ff6d843d5cc13a7a5df984d # v1.35.0
         with:
           flavor: ${{ matrix.flavor }}
           options: --set BASE_REPO="ghcr.io/uds-packages"
-          registry1-username: ${{ secrets.IRON_BANK_ROBOT_USERNAME }}
-          registry1-password: ${{ secrets.IRON_BANK_ROBOT_PASSWORD }}
           rapidfort-username: ${{ secrets.RAPIDFORT_USERNAME }}
           rapidfort-password: ${{ secrets.RAPIDFORT_PASSWORD }}
           chainguard-identity: ${{ secrets.CHAINGUARD_IDENTITY }}
