@@ -1,4 +1,4 @@
-# Copyright 2024 Defense Unicorns
+# Copyright 2024-2026 Defense Unicorns
 # SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Defense-Unicorns-Commercial
 
 kind: ZarfPackageConfig
@@ -48,31 +48,6 @@ components:
               ./zarf tools kubectl get --raw /apis/acid.zalan.do/v1/operatorconfigurations >/dev/null
               ./zarf tools kubectl get --raw /apis/acid.zalan.do/v1/postgresqls >/dev/null
               ./zarf tools kubectl get --raw /apis/acid.zalan.do/v1/postgresteams >/dev/null
-  - name: postgres-operator
-    required: true
-    only:
-      flavor: registry1
-      cluster:
-        architecture: amd64
-    import:
-      path: common
-    charts:
-      - name: postgres-operator
-        valuesFiles:
-          - ./values/registry1-values.yaml
-      - name: uds-postgres-config
-        valuesFiles:
-          - ./values/registry1-config-values.yaml
-    images:
-      # Iron Bank
-      - registry1.dso.mil/ironbank/opensource/zalando/postgres-operator:v2.0.2
-      - registry1.dso.mil/ironbank/opensource/zalando/logical-backup:v1.15.1
-      - registry1.dso.mil/ironbank/opensource/zalando/pgbouncer:1.25.2
-      # Docker image that provides PostgreSQL and Patroni bundled together for PostgreSQL HA
-      - ghcr.io/zalando/spilo-18:4.1-p2
-      # Container image that provides the postgres-exporter sidecar to create a metrics endpoint
-      - registry1.dso.mil/ironbank/opensource/prometheus/postgres-exporter:v0.21.1
-
   - name: postgres-operator
     required: true
     only:

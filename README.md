@@ -21,7 +21,6 @@ Packages are signed from the following versions onwards:
 | Flavor | First Signed Version |
 | --- | --- |
 | `upstream` | `2.0.3-uds.6` |
-| `registry1` | `2.0.2-uds.14` |
 | `unicorn` | `2.0.3-uds.14` |
 
 To verify a package, follow the below example:

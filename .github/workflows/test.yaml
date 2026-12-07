@@ -40,7 +40,7 @@ jobs:
       fail-fast: true
       matrix:
         type: [install, upgrade]
-        flavor: [upstream, registry1, unicorn]
+        flavor: [upstream, unicorn]
     uses: defenseunicorns/uds-common/.github/workflows/callable-test.yaml@807de6f4efca9f51ee5e8d3e466d5f089c9eaab8 # v1.34.1
     with:
       options: --set BASE_REPO="ghcr.io/uds-packages"
