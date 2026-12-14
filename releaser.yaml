@@ -4,7 +4,7 @@
 flavors:
   - name: upstream
     # renovate-uds: datasource=docker depName=ghcr.io/zalando/postgres-operator extractVersion=^v?(?<version>\d+\.\d+\.\d+)$
-    version: 2.0.3-uds.8
+    version: 2.0.3-uds.9
   - name: unicorn
     # renovate-uds: datasource=docker depName=cgr.dev/defenseunicorns.com/postgres-operator-fips extractVersion=^v?(?<version>\d+\.\d+\.\d+)$
-    version: 2.0.3-uds.19
+    version: 2.0.3-uds.20
