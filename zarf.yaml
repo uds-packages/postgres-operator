@@ -64,7 +64,7 @@ components:
     images:
       - ghcr.io/zalando/postgres-operator:v2.0.3
       - ghcr.io/zalando/postgres-operator/logical-backup:v2.0.3
-      - ghcr.io/cloudnative-pg/pgbouncer:1.26.1
+      - ghcr.io/cloudnative-pg/pgbouncer:1.26.2
       # Docker image that provides PostgreSQL and Patroni bundled together for PostgreSQL HA
       - ghcr.io/zalando/spilo-18:4.1-p2
       # Container image that provides the postgres-exporter sidecar to create a metrics endpoint
