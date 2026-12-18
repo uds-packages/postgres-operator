@@ -21,5 +21,5 @@ concurrency:
 
 jobs:
   auto-update:
-    uses: defenseunicorns/uds-common/.github/workflows/callable-auto-update.yaml@b77917738960da181ff6d843d5cc13a7a5df984d # v1.35.0
+    uses: defenseunicorns/uds-common/.github/workflows/callable-auto-update.yaml@490e0a606bcdd36d3f7de7a640c05c3434c680b4 # v1.35.1
     secrets: inherit # Inherits all secrets from the parent workflow.
