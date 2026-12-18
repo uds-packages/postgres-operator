@@ -18,5 +18,5 @@ jobs:
       packages: read # Allows reading the content of the repository's packages.
       id-token: write # Allows authentication to Chainguard via OIDC.
       pull-requests: write # Allows writing the scan results comment to the pull request.
-    uses: defenseunicorns/uds-common/.github/workflows/callable-scan.yaml@b77917738960da181ff6d843d5cc13a7a5df984d # v1.35.0
+    uses: defenseunicorns/uds-common/.github/workflows/callable-scan.yaml@490e0a606bcdd36d3f7de7a640c05c3434c680b4 # v1.35.1
     secrets: inherit # Inherits all secrets from the parent workflow.
